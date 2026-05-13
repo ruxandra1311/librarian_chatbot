@@ -1,0 +1,44 @@
+# Virtual environments
+
+.venv/
+venv/
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+
+.env
+.env.*
+
+# VS Code settings
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+
+# Jupyter / temp files (just in case)
+
+.ipynb_checkpoints/
+
+# Test / debug artifacts
+
+*.sqlite3
+
+# Packaging
+
+build/
+dist/
+*.egg-info/
